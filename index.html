@@ -1,0 +1,428 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MotorForge AI | Automotive Intelligence</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0b1119;
+    color: #eef4f8;
+    line-height: 1.7;
+}
+
+header {
+    padding: 24px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 1px solid #293b49;
+    background: #101923;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.accent {
+    color: #52dfc7;
+}
+
+nav a {
+    color: #b8c8d5;
+    text-decoration: none;
+    margin-right: 22px;
+}
+
+nav a:hover {
+    color: #52dfc7;
+}
+
+.hero {
+    padding: 110px 7%;
+    background: radial-gradient(
+        ellipse at top right,
+        #17413f,
+        #101923 45%,
+        #0b1119 75%
+    );
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 90px);
+    line-height: 1.05;
+    margin: 25px 0;
+    letter-spacing: -3px;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 21px;
+    color: #afc0ce;
+}
+
+.badge {
+    display: inline-block;
+    padding: 7px 16px;
+    background: #163532;
+    border: 1px solid #398c7d;
+    color: #52dfc7;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 25px;
+    margin-top: 20px;
+    background: #52dfc7;
+    color: #09201d;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 7%;
+}
+
+h2 {
+    font-size: clamp(30px, 4vw, 44px);
+    margin: 0 0 20px;
+}
+
+.subtitle {
+    color: #a9bdcb;
+    max-width: 850px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.card {
+    background: #141f2a;
+    border: 1px solid #2d404e;
+    border-radius: 14px;
+    padding: 28px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    border-color: #52dfc7;
+    transform: translateY(-3px);
+}
+
+.card h3 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.card p {
+    color: #a9bdcb;
+}
+
+.number {
+    color: #52dfc7;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.status {
+    display: inline-block;
+    color: #83e7af;
+    font-size: 13px;
+    padding: 5px 10px;
+    background: #19382e;
+    border-radius: 5px;
+}
+
+.alt {
+    background: #101923;
+    border-top: 1px solid #293b49;
+    border-bottom: 1px solid #293b49;
+}
+
+footer {
+    padding: 35px 7%;
+    border-top: 1px solid #293b49;
+    color: #91a5b5;
+    background: #080e14;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 65px 6%;
+    }
+    section {
+        padding: 40px 6%;
+    }
+    nav a {
+        margin-right: 12px;
+    }
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        MOTORFORGE <span class="accent">AI</span>
+    </div>
+
+    <nav>
+        <a href="#features">Features</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#partners">Partnerships</a>
+        <a href="#privacy">Privacy</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <span class="badge">
+        CURRENTLY IN DEVELOPMENT
+    </span>
+
+    <h1>
+        Find it.<br>
+        Build it.<br>
+        <span class="accent">Make it yours.</span>
+    </h1>
+
+    <p>
+        An intelligent automotive platform designed
+        to bring vehicle discovery, research,
+        aftermarket parts and interactive
+        customization together in one workspace.
+    </p>
+
+    <a class="button" href="#features">
+        Explore MotorForge
+    </a>
+
+</section>
+
+<section id="features">
+
+    <div class="number">THE PLATFORM</div>
+
+    <h2>From research to the build.</h2>
+
+    <p class="subtitle">
+        MotorForge AI is an independent automotive
+        software project currently undergoing private
+        development and testing.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <span class="number">01 / DISCOVER</span>
+            <h3>Vehicle Discovery</h3>
+            <p>
+                Discover vehicles based on budget,
+                preferences, specifications and
+                available marketplace listings.
+            </p>
+            <span class="status">Prototype implemented</span>
+        </div>
+
+        <div class="card">
+            <span class="number">02 / RESEARCH</span>
+            <h3>Vehicle Intelligence</h3>
+            <p>
+                Research safety ratings, recalls,
+                owner complaints and fuel economy
+                using available government data.
+            </p>
+            <span class="status">Prototype implemented</span>
+        </div>
+
+        <div class="card">
+            <span class="number">03 / CUSTOMIZE</span>
+            <h3>3D Build Studio</h3>
+            <p>
+                Visualize wheels, paint finishes,
+                ride height and imported aftermarket
+                components in an interactive 3D studio.
+            </p>
+            <span class="status">Prototype implemented</span>
+        </div>
+
+        <div class="card">
+            <span class="number">04 / SHOP</span>
+            <h3>Parts Marketplace</h3>
+            <p>
+                Discover aftermarket products,
+                compare available prices and
+                evaluate marketplace-reported
+                vehicle compatibility.
+            </p>
+            <span class="status">Prototype implemented</span>
+        </div>
+
+        <div class="card">
+            <span class="number">05 / PLAN</span>
+            <h3>Smart Garage</h3>
+            <p>
+                Organize vehicles, plan modifications,
+                estimate monthly payments and
+                evaluate ownership expenses.
+            </p>
+            <span class="status">Prototype implemented</span>
+        </div>
+
+        <div class="card">
+            <span class="number">06 / AI</span>
+            <h3>Automotive AI Assistant</h3>
+            <p>
+                Explore automotive questions and
+                vehicle research through a locally
+                hosted artificial intelligence system.
+            </p>
+            <span class="status">Prototype implemented</span>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="alt" id="roadmap">
+
+    <div class="number">THE FUTURE</div>
+
+    <h2>Development Roadmap</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Multi-retailer Marketplace</h3>
+            <p>
+                Planned integrations with additional
+                automotive retailers through authorized
+                APIs and product catalogs.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Realistic Vehicle Generation</h3>
+            <p>
+                Planned original vehicle-specific
+                3D geometry and more detailed
+                visual customization.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Intelligent Build Planning</h3>
+            <p>
+                Planned improvements to modification
+                recommendations, fitment evaluation
+                and overall build estimates.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="partners">
+
+    <div class="number">PARTNERSHIPS</div>
+
+    <h2>Connecting drivers with automotive retailers.</h2>
+
+    <p class="subtitle">
+        MotorForge AI is seeking official automotive
+        retailer partnerships and authorized catalog
+        integrations to help future users discover
+        relevant parts, evaluate compatibility and
+        visit retailer product listings.
+    </p>
+
+    <p class="subtitle">
+        The application is currently in development
+        and has not been publicly launched.
+        Additional retailer partnerships are planned
+        and are not currently represented as active.
+    </p>
+
+</section>
+
+<section class="alt" id="privacy">
+
+    <h2>Privacy and Disclosures</h2>
+
+    <h3>Website Privacy</h3>
+
+    <p class="subtitle">
+        This promotional website does not use forms,
+        advertising trackers, analytics or custom cookies.
+        The hosting provider may process technical
+        request information under its own privacy policy.
+        The private MotorForge application is not hosted
+        on this website.
+    </p>
+
+    <h3>Affiliate Disclosure</h3>
+
+    <p class="subtitle">
+        MotorForge AI may participate in affiliate
+        programs in the future and may earn commissions
+        from qualifying purchases. This promotional
+        website currently contains no affiliate shopping links.
+    </p>
+
+    <h3>Vehicle Compatibility</h3>
+
+    <p class="subtitle">
+        Marketplace-reported vehicle compatibility,
+        product prices and availability are not guarantees.
+        Users should confirm manufacturer specifications
+        and seller fitment information before purchasing.
+    </p>
+
+</section>
+
+<footer>
+
+    <strong>MotorForge AI</strong>
+
+    <p>
+        Independent automotive software project.
+        Currently in development.
+    </p>
+
+    <p>
+        Not affiliated with the vehicle manufacturers
+        or marketplaces mentioned on this website.
+    </p>
+
+</footer>
+
+</body>
+</html>
